@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -18,15 +18,45 @@
         Create Notes
       </button>
       <div id="container">
-        <!-- <div  style="width: 300px; height: 120px; background-color:white; color:gray; border:1px;">
-           <p contenteditable="true">
-
-           </p>
-            <button contenteditable="false">
-                Delete
-            </button>
-        </div> -->
+        
       </div>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="NotesApp" content="Notes Taking" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Notes App</title>
+  </head>
+  <body class="bg-gray-100 font-sans antialiased">
+    <div
+      class="w-[90%] mx-auto mt-10 p-8 bg-white rounded-2xl shadow-xl space-y-6"
+    >
+      <div
+        class="flex flex-col md:flex-row md:items-center md:justify-between space-y-4 md:space-y-0"
+      >
+        <h1 class="font-bold text-4xl text-gray-800">My Notes</h1>
+        <button
+          id="takingNotes"
+          class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full shadow-sm text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition-all duration-300"
+        >
+          Create New Note
+        </button>
+      </div>
+
+      <hr class="border-gray-200" />
+
+      <div
+        id="container"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+      >
+        </div>
     </div>
     <script src="./index.js"></script>
   </body>
