@@ -1,6 +1,9 @@
 const takingNotes= document.getElementById('takingNotes');
 let Container= document.getElementById('container');
+takingNotes.addEventListener('click',()=>{
 
+  handleCreateNotes()
+})
 function handleCreateNotes(){
     // Create elements
      const div= document.createElement('div');
@@ -32,4 +35,12 @@ function handleCreateNotes(){
      Container.appendChild(div);
      div.appendChild(p)
      div.appendChild(Delete)
-}
+// p.addEventListener('input',()=>{
+//   console.log(p.innerText);
+  
+// })
+p.addEventListener('input', () => {
+    console.log(p.innerText);
+});
+
+    }
